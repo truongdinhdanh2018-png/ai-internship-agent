@@ -1,0 +1,4 @@
+requests
+google-genai>=3.10
+pydantic
+python-dotenv
